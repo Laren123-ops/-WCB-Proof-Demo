@@ -1,4 +1,4 @@
-# AI 基础概念 - 精简版
+# AI 基础概念 
 
 ## 1. LLM (Large Language Model)
 
